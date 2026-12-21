@@ -351,61 +351,61 @@ The following visualizations represent the different stages of customer segmenta
 
 Explores pairwise relationships and distributions among selected customer features.
 
-![Pair Plot of Relevant Features](images/pair_plot_of_relative_features.webp)
+![Pair Plot of Relevant Features](images/pair_plot_of_relative_features.png)
 
 ### 2. Correlation Heatmap
 
 Displays correlations between important numerical customer features.
 
-![Correlation Heatmap](images/heatMap.webp)
+![Correlation Heatmap](images/heatMap.png)
 
 ### 3. 3D PCA Visualization
 
 Visualizes customer data projected onto the first three principal components.
 
-![3D PCA Visualization](images/pca_3d_visualization.webp)
+![3D PCA Visualization](images/pca_3d_visualization.png)
 
 ### 4. Elbow Method
 
 Uses Within-Cluster Sum of Squares (WCSS) to identify a suitable number of clusters.
 
-![Elbow Method](images/K_value_with_elbow_method.webp)
+![Elbow Method](images/K_value_with_elbow_method.png)
 
 ### 5. Silhouette Score Analysis
 
 Evaluates cluster cohesion and separation for different values of K.
 
-![Silhouette Score Analysis](images/K_value_with_Silhouette_Score.webp)
+![Silhouette Score Analysis](images/K_value_with_Silhouette_Score.png)
 
 ### 6. Combined Clustering Evaluation
 
 Combines WCSS and Silhouette Scores to compare different cluster counts.
 
-![Combined Clustering Evaluation](images/Combine_plot.webp)
+![Combined Clustering Evaluation](images/Combine_plot.png)
 
 ### 7. K-Means Clustering
 
 Visualizes customer groups identified using the K-Means clustering algorithm.
 
-![K-Means Clustering](images/K_means_clustering.webp)
+![K-Means Clustering](images/K_means_clustering.png)
 
 ### 8. Agglomerative Clustering
 
 Visualizes customer groups identified using Hierarchical Agglomerative Clustering.
 
-![Agglomerative Clustering](images/Agglomerative_Clustering.webp)
+![Agglomerative Clustering](images/Agglomerative_Clustering.png)
 
 ### 9. Characterization of Clusters
 
 Shows the distribution and characteristics of customers across identified clusters.
 
-![Characterization of Clusters](images/Characterization_of_clusters.webp)
+![Characterization of Clusters](images/Characterization_of_clusters.png)
 
 ### 10. Income and Spending Pattern
 
 Visualizes the relationship between customer income and total spending across customer segments.
 
-![Income and Spending Pattern](images/Income_And_Spending_pattern.webp)
+![Income and Spending Pattern](images/Income_And_Spending_pattern.png)
 
 ---
 
@@ -465,10 +465,6 @@ SmartCart/
 │   ├── Agglomerative_Clustering.webp
 │   ├── Characterization_of_clusters.webp
 │   └── Income_And_Spending_pattern.webp
-│
-├── reports/
-│   ├── CALCULATIONS_AND_FINDINGS.md
-│   └── clustering_evaluation.csv
 │
 ├── README.md
 ├── requirements.txt
